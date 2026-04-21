@@ -1,0 +1,130 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1 (Organic & Earthy)",
+  "typography": {
+    "primary_font": "Cabinet Grotesk",
+    "primary_font_url": "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@100,200,300,400,500,700,800,900&display=swap",
+    "body_font": "Manrope",
+    "body_font_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap",
+    "logo_style": "font-primary font-black text-2xl md:text-3xl tracking-tighter text-stone-900",
+    "h1": "font-primary font-bold text-5xl md:text-6xl lg:text-7xl tracking-tighter leading-[1.1] text-stone-900",
+    "h2": "font-primary font-bold text-3xl md:text-5xl tracking-tight leading-tight text-stone-900",
+    "h3": "font-primary font-semibold text-2xl md:text-3xl tracking-tight text-stone-800",
+    "body_text": "font-body text-base md:text-lg leading-relaxed text-stone-600",
+    "labels": "font-body uppercase text-xs font-bold tracking-[0.2em] text-green-800",
+    "rules": [
+      "Never use Inter, Roboto, or Open Sans for headings.",
+      "Headlines > 32px MUST use tracking-tight or tracking-tighter.",
+      "Line height: tight (leading-none or leading-[1.1]) for headers, loose (leading-relaxed) for body.",
+      "Hierarchy gap: The jump between a heading and subheading must not exceed 2 Tailwind steps."
+    ]
+  },
+  "colors": {
+    "background": {
+      "primary": "#FAFAF9",
+      "primary_class": "bg-stone-50",
+      "secondary": "#F5F5F4",
+      "secondary_class": "bg-stone-100"
+    },
+    "surface": {
+      "card": "#FFFFFF",
+      "card_class": "bg-white",
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/40"
+    },
+    "brand": {
+      "primary": "#2D6A4F",
+      "primary_class": "bg-[#2D6A4F]",
+      "primary_hover": "#40916C",
+      "primary_hover_class": "hover:bg-[#40916C]"
+    },
+    "text": {
+      "primary": "#1C1917",
+      "primary_class": "text-stone-900",
+      "secondary": "#57534E",
+      "secondary_class": "text-stone-500",
+      "on_brand": "#FFFFFF",
+      "on_brand_class": "text-white"
+    },
+    "rules": [
+      "Use stone/warm greys, never pure #000000 or #808080.",
+      "Ensure text meets APCA standards against backgrounds.",
+      "Always explicitly set text color on hover."
+    ]
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing Philosophy: Use 2-3x more spacing than typical designs (p-8, p-12, p-16, p-24, p-32).",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "sections": {
+      "header": "Crystal Glassmorphism sticky header. z-50. bg-white/70 backdrop-blur-xl border-b border-stone-200.",
+      "hero": "Asymmetrical split or overlapping bento grid. Left side: Text and CTA. Right side: Large organic image (max-h-[80vh]). Use generous padding.",
+      "about": "py-24 md:py-32 bg-stone-50. Organic storytelling with typography.",
+      "services": "Mode A: The Tetris Grid. grid-cols-1 md:grid-cols-12 gap-6 md:gap-8. Mix tall (col-span-4 row-span-2) and square (col-span-4 row-span-1) shapes. No prices, focus on visual categories and WhatsApp CTA.",
+      "reviews": "The Editorial Ribbon (Marquee). Pale background with dark earthy text. Massive gaps (gap-32) between items. Very slow smooth drift.",
+      "location": "Grid Layout (grid-cols-1 lg:grid-cols-2). Left: Clean contact info & hours. Right: Embedded Google Map with rounded-2xl corners and subtle border.",
+      "footer": "py-24 bg-[#2D6A4F] text-white. Contrast shift from the main body. Include massive brand name at the bottom text-[8vw]."
+    },
+    "components": {
+      "cards": "Flat solid surfaces with subtle 1px border (border-stone-200), no heavy shadows. On hover: slight lift (-translate-y-1) and subtle shadow (shadow-xl shadow-stone-200/50).",
+      "buttons": "Rounded-full for WhatsApp CTA, rectangular with rounded-md for others. Always use #2D6A4F for primary CTAs.",
+      "floating_whatsapp": "Fixed bottom-6 right-6 z-[100]. Green background (#25D366 or brand green). Apply a subtle pulsing animation or tracing beam effect."
+    }
+  },
+  "animations": {
+    "hover": "transition-all duration-300 ease-out",
+    "entrance": "Staggered fade-up for grid items (framer-motion).",
+    "marquee": "Use react-fast-marquee for reviews.",
+    "rules": [
+      "Respect prefers-reduced-motion.",
+      "Do not use transition: all, specify properties (e.g., transition-colors, transition-transform)."
+    ]
+  },
+  "media_and_images": {
+    "rules": [
+      "Never use placeholder URLs (via.placeholder.com).",
+      "Images must not exceed 80vh on mobile."
+    ],
+    "image_urls": [
+      {
+        "category": "hero",
+        "description": "Lush green agricultural field at sunrise to establish trust, growth, and the rural context.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/2bbb5d2d-2adb-4930-bf30-54c7e9eb16fd/images/31379729c49af65fc569bc2e9e3cf0b021800e2fe1107a728100059819ce64b9.png"
+      },
+      {
+        "category": "services_gardening",
+        "description": "High-quality minimalist flat lay of gardening tools and seeds for the 'Jardinagem / Sementes' category.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/2bbb5d2d-2adb-4930-bf30-54c7e9eb16fd/images/868cff51f7db8637e5af7c60cbb0164bafed812dbe4e9f17dc56539975132a94.png"
+      },
+      {
+        "category": "services_pets",
+        "description": "Happy golden retriever in a green backyard for the 'Acessórios Pet / Rações' category.",
+        "url": "https://static.prod-images.emergentagent.com/jobs/2bbb5d2d-2adb-4930-bf30-54c7e9eb16fd/images/e0ede6c10edc83483e1c6ed7c8537413067c32a7eb366baac994961ef56a2b43.png"
+      },
+      {
+        "category": "about_us",
+        "description": "Plowed agricultural field representing preparation, history, and rural roots in Ponta Grossa.",
+        "url": "https://images.pexels.com/photos/37168028/pexels-photo-37168028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      },
+      {
+        "category": "services_agriculture",
+        "description": "Hands holding seeds, perfect for agricultural tools and seeds category.",
+        "url": "https://images.pexels.com/photos/7782153/pexels-photo-7782153.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ]
+  },
+  "testing_attributes": {
+    "rules": [
+      "All interactive elements MUST include a data-testid attribute.",
+      "Use kebab-case, role-based naming (e.g., data-testid='whatsapp-floating-button')."
+    ]
+  },
+  "instructions_to_main_agent": {
+    "1": "This is a React Single Page Application (Marketing Site). Do not implement a backend.",
+    "2": "Strictly follow the typography URLs provided. Inject font links in index.html and update tailwind.config.js to include font families 'primary': ['Cabinet Grotesk', 'sans-serif'] and 'body': ['Manrope', 'sans-serif'].",
+    "3": "No product pricing. Focus all CTAs on redirecting to WhatsApp. Ensure the floating WhatsApp button is persistent.",
+    "4": "Use pure HTML/Tailwind for the layout structure, taking advantage of CSS Grid (Bento style). Avoid Shadcn 'Card' wrappers if they restrict the bento grid layouts.",
+    "5": "Do not include an official image logo; construct a typographic logo using the primary font.",
+    "6": "Ensure mobile responsiveness first; rural clients heavily use mobile devices.",
+    "7": "Use lucide-react for all icons (e.g., MapPin, Clock, Phone, MessageCircle, Star).",
+    "8": "Implement react-fast-marquee for the customer reviews section to create the 'Editorial Ribbon' effect."
+  }
+}
